@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: findmypart-backend
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt && FLASK_APP=run.py flask db upgrade
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 2 run:app
+    healthCheckPath: /api/health
+    envVars:
+      - key: FLASK_ENV
+        value: production
+      - key: FLASK_DEBUG
+        value: "False"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: FRONTEND_ORIGIN
+        sync: false
+      - key: DEMO_MODE
+        value: "False"
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.8-flash
+      - key: MAX_IMAGE_UPLOAD_MB
+        value: "10"
