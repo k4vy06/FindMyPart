@@ -8,6 +8,7 @@ import {
   INITIAL_REQUESTS,
   INITIAL_SUPPLIERS,
 } from './data/mockData';
+import { AboutPage } from './pages/AboutPage';
 import { AnalyticsPage } from './pages/AnalyticsPage';
 import { DashboardPage } from './pages/DashboardPage';
 import { FindPartPage } from './pages/FindPartPage';
@@ -173,6 +174,7 @@ function App() {
                   requestsCount={requests.length}
                 />
               )}
+              {activeView === 'about' && <AboutPage />}
               {activeView === 'settings' && <SettingsPage />}
             </div>
           </main>

@@ -45,6 +45,7 @@ const DEFAULT_DEMO_USER = {
       'profile',
       'verification',
       'analytics',
+      'about',
       'settings',
     ],
   },

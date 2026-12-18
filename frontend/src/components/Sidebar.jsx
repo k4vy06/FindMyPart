@@ -4,6 +4,7 @@ import {
   ClipboardList,
   Database,
   ExternalLink,
+  FileText,
   LayoutDashboard,
   MapPin,
   Search,
@@ -45,6 +46,7 @@ export function Sidebar({
     { id: 'profile', label: 'Business Profile', icon: User },
     { id: 'verification', label: 'Verification', icon: ShieldCheck },
     { id: 'analytics', label: 'Analytics', icon: BarChart3 },
+    { id: 'about', label: 'About Us', icon: FileText },
     { id: 'settings', label: 'Settings', icon: Settings },
   ];
 

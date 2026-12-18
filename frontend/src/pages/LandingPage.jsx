@@ -118,9 +118,13 @@ export function LandingPage({ onEnterWorkspace, onOpenAuthModal, healthState }) 
             <a href="#who-we-serve" className="hover:text-white transition-colors">
               For Sellers
             </a>
-            <a href="#why-findmypart" className="hover:text-white transition-colors">
+            <button
+              type="button"
+              onClick={() => onEnterWorkspace('about')}
+              className="hover:text-white transition-colors cursor-pointer"
+            >
               About
-            </a>
+            </button>
           </nav>
 
           <div className="flex items-center gap-2.5">
@@ -304,6 +308,17 @@ export function LandingPage({ onEnterWorkspace, onOpenAuthModal, healthState }) 
                 </li>
               ))}
             </ul>
+
+            <div className="pt-2">
+              <button
+                type="button"
+                onClick={() => onEnterWorkspace('about')}
+                className="inline-flex items-center gap-2 rounded-full bg-[#101C54] px-6 py-3 text-xs sm:text-sm font-extrabold text-white shadow-md hover:bg-[#2450D8] transition-colors cursor-pointer"
+              >
+                View About Us
+                <ArrowRight className="h-4 w-4" />
+              </button>
+            </div>
           </div>
 
           <div className="lg:col-span-6 grid grid-cols-2 sm:grid-cols-3 gap-4">
